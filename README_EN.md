@@ -4,6 +4,31 @@ RxGuard is a local educational Streamlit prototype. It combines the earlier mapp
 
 > **Important:** RxGuard must not be used to process real prescriptions or decide whether to dispense them. It is not presented as a medical device, certified system, or tool that establishes legal compliance. Its rules remain under review. The app does not authenticate reviewers or approve mappings. Do not enter patient data or real prescription content.
 
+## Screenshots
+
+The images below show the application UI. Product data shown in DEMO mode is fictional.
+
+### Project overview
+
+![RxGuard dashboard](docs/screenshots/przegl%C4%85d%20projektu.png)
+
+### Synthetic case library
+
+![Synthetic case library](docs/screenshots/biblioteka%20przypadkow.png)
+
+### Product catalog and mappings
+
+![Product catalog and mappings](docs/screenshots/produkty%20i%20mapowania.png)
+
+### Demo laboratory
+
+![Demo laboratory](docs/screenshots/laboratorium%20demonstracyjne.png)
+
+### Integrity audit
+
+![Integrity audit](docs/screenshots/audyt.png)
+
+
 ## Version 1.0 features
 
 - 11 synthetic scenarios in a case library, linked to rule identifiers and a registry version.
