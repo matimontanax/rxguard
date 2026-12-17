@@ -4,6 +4,31 @@ RxGuard to lokalny prototyp edukacyjny w Streamlit. Łączy wcześniejsze funkcj
 
 > **Ważne:** RxGuard nie służy do obsługi prawdziwych recept ani podejmowania decyzji o ich realizacji. Nie jest deklarowany jako wyrób medyczny, system certyfikowany ani narzędzie potwierdzające zgodność prawną. Reguły pozostają w statusie przeglądu. Aplikacja nie uwierzytelnia recenzentów i nie zatwierdza mapowań. Nie wpisuj danych pacjentów ani treści prawdziwych recept.
 
+## Zrzuty ekranu
+
+Poniższe obrazy przedstawiają demonstracyjny interfejs aplikacji. Dane widoczne w trybie DEMO są fikcyjne.
+
+### Przegląd projektu
+
+![Dashboard RxGuard](docs/screenshots/przegl%C4%85d%20projektu.png)
+
+### Biblioteka przypadków
+
+![Biblioteka syntetycznych przypadków](docs/screenshots/biblioteka%20przypadkow.png)
+
+### Katalog produktów i mapowania
+
+![Katalog produktów i mapowania](docs/screenshots/produkty%20i%20mapowania.png)
+
+### Laboratorium demonstracyjne
+
+![Laboratorium demonstracyjne](docs/screenshots/laboratorium%20demonstracyjne.png)
+
+### Audyt integralności
+
+![Audyt integralności](docs/screenshots/audyt.png)
+
+
 ## Co zawiera wersja 1.0
 
 - 11 syntetycznych scenariuszy w bibliotece przypadków; scenariusze są powiązane z identyfikatorami reguł i wersją rejestru.
