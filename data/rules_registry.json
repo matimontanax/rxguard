@@ -1,0 +1,90 @@
+{
+  "registry_version": "1.1",
+  "last_reviewed_at": "2026-11-27",
+  "governance_notice": "Wszystkie reguły w v0.7 mają status in_review. To demonstracja ograniczonego zakresu § 6 i § 7 rozporządzenia; nie są zatwierdzone do użycia zawodowego. Przed statusem approved wymagany jest przegląd farmaceuty/prawnika, testy i sprawdzenie dat obowiązywania.",
+  "rules": [
+    {
+      "rule_id": "RPSY-006-001",
+      "title": "Sposób podania ilości substancji",
+      "description": "Dla preparatu objętego § 6 ust. 1 sprawdza, czy wskazano ilość sumaryczną albo ilość jednostek dawkowania wraz z wielkością dawki; dla recepty papierowej uwzględnia zapis słowny.",
+      "category": "formal",
+      "status": "in_review",
+      "scope": "Recepty na preparaty zawierające środek odurzający lub substancję psychotropową; nie klasyfikuje samodzielnie produktu.",
+      "legal_basis": "Rozporządzenie Ministra Zdrowia z 11.09.2006 r., tekst jednolity Dz.U. 2025 poz. 1678, § 6 ust. 1.",
+      "source_url": "https://eli.gov.pl/api/acts/DU/2025/1678/text/O/D20251678.pdf",
+      "valid_from": "do ustalenia w przeglądzie historycznym",
+      "valid_to": null,
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "test_case_ids": [
+        "RPSY-T001-PASS-TOTAL",
+        "RPSY-T001-PASS-UNITS",
+        "RPSY-T001-FAIL-MISSING",
+        "RPSY-T001-FAIL-PAPER-WORDS"
+      ],
+      "owner": "RxGuard",
+      "notes": "Nie ustanawia osobnego pola nakazującego dopisanie nazwy substancji bezpośrednio obok ilości. Nie obejmuje innych wymogów art. 96a Prawa farmaceutycznego."
+    },
+    {
+      "rule_id": "RPSY-006-002",
+      "title": "Jeden preparat objęty regulacją na recepcie",
+      "description": "Sprawdza, czy w ramach testowanego scenariusza wskazano jeden preparat zawierający środek odurzający lub substancję psychotropową i brak innych produktów leczniczych.",
+      "category": "formal",
+      "status": "in_review",
+      "scope": "Recepty na preparaty zawierające środek odurzający lub substancję psychotropową; wymaga potwierdzenia zakresu produktu.",
+      "legal_basis": "Rozporządzenie Ministra Zdrowia z 11.09.2006 r., tekst jednolity Dz.U. 2025 poz. 1678, § 6 ust. 2.",
+      "source_url": "https://eli.gov.pl/api/acts/DU/2025/1678/text/O/D20251678.pdf",
+      "valid_from": "do ustalenia w przeglądzie historycznym",
+      "valid_to": null,
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "test_case_ids": [
+        "RPSY-T002-PASS",
+        "RPSY-T002-FAIL-MULTIPLE"
+      ],
+      "owner": "RxGuard",
+      "notes": "Wymaga prawidłowego ustalenia liczby pozycji na recepcie i klasyfikacji preparatu. Nie analizuje oryginalnego dokumentu."
+    },
+    {
+      "rule_id": "RPSY-007-003",
+      "title": "Sposób dawkowania dla grup I-N i II-P",
+      "description": "Dla recept objętych § 7 ust. 1 sprawdza obecność sposobu dawkowania na recepcie.",
+      "category": "formal",
+      "status": "in_review",
+      "scope": "Preparaty zawierające środek odurzający grupy I-N lub substancję psychotropową grupy II-P.",
+      "legal_basis": "Rozporządzenie Ministra Zdrowia z 11.09.2006 r., tekst jednolity Dz.U. 2025 poz. 1678, § 7 ust. 1 i 3.",
+      "source_url": "https://eli.gov.pl/api/acts/DU/2025/1678/text/O/D20251678.pdf",
+      "valid_from": "do ustalenia w przeglądzie historycznym",
+      "valid_to": null,
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "test_case_ids": [
+        "RPSY-T003-PASS",
+        "RPSY-T003-FAIL-NO-DOSAGE"
+      ],
+      "owner": "RxGuard",
+      "notes": "Nie ocenia sensowności klinicznej, jednoznaczności ani bezpieczeństwa dawkowania."
+    },
+    {
+      "rule_id": "RPSY-007-001",
+      "title": "Maksymalny okres 90 dni dla grup I-N i II-P",
+      "description": "Porównuje ręcznie wprowadzony, zweryfikowany przez użytkownika okres stosowania z limitem 90 dni.",
+      "category": "quantity",
+      "status": "in_review",
+      "scope": "Preparaty zawierające środek odurzający grupy I-N lub substancję psychotropową grupy II-P.",
+      "legal_basis": "Rozporządzenie Ministra Zdrowia z 11.09.2006 r., tekst jednolity Dz.U. 2025 poz. 1678, § 7 ust. 1.",
+      "source_url": "https://eli.gov.pl/api/acts/DU/2025/1678/text/O/D20251678.pdf",
+      "valid_from": "do ustalenia w przeglądzie historycznym",
+      "valid_to": null,
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "test_case_ids": [
+        "RPSY-T004-PASS-90",
+        "RPSY-T004-FAIL-91",
+        "RPSY-T004-REVIEW-UNKNOWN"
+      ],
+      "owner": "RxGuard",
+      "notes": "RxGuard nie oblicza liczby dni z dowolnego tekstu dawkowania i nie ocenia zapotrzebowania pacjenta; liczba dni jest wejściem ręcznym."
+    }
+  ]
+}

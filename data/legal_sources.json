@@ -1,0 +1,39 @@
+{
+  "snapshot_checked_at": "2026-11-27",
+  "sources": [
+    {
+      "source_id": "PL-RX-PSY-2025-1678",
+      "title": "Obwieszczenie Ministra Zdrowia z 24 listopada 2025 r. – tekst jednolity rozporządzenia w sprawie środków odurzających, substancji psychotropowych, prekursorów kategorii 1 i preparatów zawierających te środki lub substancje",
+      "citation": "Dz.U. 2025 poz. 1678",
+      "url": "https://eli.gov.pl/api/acts/DU/2025/1678/text/O/D20251678.pdf",
+      "relevant_sections": ["§ 6 ust. 1", "§ 6 ust. 2", "§ 7 ust. 1", "§ 7 ust. 3"],
+      "use": "Źródło tekstu reguł demonstracyjnych w v0.6. Pełna analiza innych wymogów recepty nie jest objęta tą wersją."
+    },
+    {
+      "source_id": "PL-CONTROLLED-LIST-2026-1419",
+      "title": "Obwieszczenie Ministra Zdrowia z 21 września 2026 r. – tekst jednolity wykazu substancji psychotropowych, środków odurzających i nowych substancji psychoaktywnych",
+      "citation": "Dz.U. 2026 poz. 1419",
+      "url": "https://eli.gov.pl/api/acts/DU/2026/1419/text.pdf",
+      "relevant_sections": ["Załącznik nr 1, część 2 – grupa II-P, poz. 82", "uwaga końcowa do grupy II-P"],
+      "use": "Źródło kandydata mapowania lisdeksamfetaminy. Mapowanie RPL pozostaje niezatwierdzone do przeglądu eksperta."
+    },
+    {
+      "source_id": "PL-RX-PSY-AMENDMENT-2026-1516",
+      "title": "Rozporządzenie Ministra Zdrowia z 12 listopada 2026 r. zmieniające rozporządzenie w sprawie środków odurzających i substancji psychotropowych",
+      "citation": "Dz.U. 2026 poz. 1516",
+      "url": "https://eli.gov.pl/api/acts/DU/2026/1516/ogl/pol",
+      "entry_into_force": "2027-01-01",
+      "relevant_sections": ["§ 3 – ewidencja apteczna"],
+      "use": "Zmiana przyszła dotycząca § 3. Nie jest implementowana w testach reguł receptowych v0.6. Monitorować przed 2027-01-01."
+    },
+    {
+      "source_id": "PL-PHARMACY-LAW-AMENDMENT-2026-1518",
+      "title": "Ustawa z 22 października 2026 r. o zmianie ustawy – Prawo farmaceutyczne",
+      "citation": "Dz.U. 2026 poz. 1518",
+      "url": "https://eli.gov.pl/eli/DU/2026/1518/ogl/pol",
+      "entry_into_force": "2026-12-03",
+      "relevant_sections": ["Do analizy przed rozszerzeniem walidacji na pozostałe wymagania art. 96a Prawa farmaceutycznego"],
+      "use": "Przyszła zmiana prawa farmaceutycznego; nie jest analizowana ani implementowana w v0.6. Wymaga osobnego przeglądu przed poszerzeniem zakresu produktu."
+    }
+  ]
+}

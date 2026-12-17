@@ -1,0 +1,35 @@
+{
+  "source_file": "Rejestr_Produktow_Leczniczych_calosciowy_stan_na_dzien_20261127.xlsx",
+  "source_sheet": "Lista Produktow Leczniczych",
+  "source_snapshot_date": "2026-11-27",
+  "source_total_rows_excluding_header": 23045,
+  "source_human_rows": 20395,
+  "source_veterinary_rows_excluded": 2650,
+  "source_type_filter": "Rodzaj preparatu = Ludzki",
+  "columns_included": [
+    "product_id",
+    "name",
+    "common_name",
+    "product_type",
+    "route",
+    "strength",
+    "dosage_form",
+    "procedure_type",
+    "authorization_number",
+    "authorization_validity",
+    "atc_code",
+    "authorization_holder",
+    "packages",
+    "active_ingredient",
+    "leaflet_url",
+    "characteristic_url",
+    "safety_messages_url"
+  ],
+  "source_origin": "User-provided RPL Excel export",
+  "notes": [
+    "Snapshot export, not a live connection to URPL.",
+    "Source text is preserved for product attributes; no clinical or legal interpretation is inferred.",
+    "Package details are retained as original multiline text.",
+    "Product registration is not proof that a specific prescription is legally or clinically correct."
+  ]
+}

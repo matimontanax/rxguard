@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "library_version": "1.0.0",
+  "data_classification": "synthetic_only",
+  "cases": [
+    {
+      "case_id": "RPSY-T001-PASS-TOTAL",
+      "rule_id": "RPSY-006-001",
+      "title": "Ilość sumaryczna — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "preliminary_pass",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T001-PASS-UNITS",
+      "rule_id": "RPSY-006-001",
+      "title": "Jednostki dawkowania i dawka — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "preliminary_pass",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "units_and_dose",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T001-FAIL-MISSING",
+      "rule_id": "RPSY-006-001",
+      "title": "Brak obu form podania ilości — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "potential_noncompliance",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "missing",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T001-FAIL-PAPER-WORDS",
+      "rule_id": "RPSY-006-001",
+      "title": "Recepta papierowa bez ilości słownie — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "potential_noncompliance",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "paper",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T002-PASS",
+      "rule_id": "RPSY-006-002",
+      "title": "Jeden preparat objęty regułą i brak innych produktów — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "preliminary_pass",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T002-FAIL-MULTIPLE",
+      "rule_id": "RPSY-006-002",
+      "title": "Obecność dodatkowego produktu — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "potential_noncompliance",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 1,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T003-PASS",
+      "rule_id": "RPSY-007-003",
+      "title": "Podano sposób dawkowania — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "preliminary_pass",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T003-FAIL-NO-DOSAGE",
+      "rule_id": "RPSY-007-003",
+      "title": "Niepotwierdzony sposób dawkowania — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "potential_noncompliance",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": false,
+        "estimated_days": 30
+      }
+    },
+    {
+      "case_id": "RPSY-T004-PASS-90",
+      "rule_id": "RPSY-007-001",
+      "title": "Ręcznie podane 90 dni — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "preliminary_pass",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 90
+      }
+    },
+    {
+      "case_id": "RPSY-T004-FAIL-91",
+      "rule_id": "RPSY-007-001",
+      "title": "Ręcznie podane 91 dni — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "potential_noncompliance",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": 91
+      }
+    },
+    {
+      "case_id": "RPSY-T004-REVIEW-UNKNOWN",
+      "rule_id": "RPSY-007-001",
+      "title": "Nieustalony okres — scenariusz demonstracyjny",
+      "synthetic_only": true,
+      "rules_registry_version": "1.1",
+      "law_snapshot_date": "2026-11-27",
+      "expected_status": "needs_review",
+      "inputs": {
+        "controlled_scope": "yes",
+        "amount_basis": "total",
+        "prescription_form": "electronic",
+        "amount_written_in_words": false,
+        "special_preparations_count": 1,
+        "other_products_count": 0,
+        "controlled_group": "II-P",
+        "dosage_present": true,
+        "estimated_days": null
+      }
+    }
+  ]
+}

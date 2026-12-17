@@ -1,0 +1,7 @@
+RxGuard v1.0.0
+
+- Dodano read-only bibliotekę 11 syntetycznych przypadków powiązanych z istniejącymi identyfikatorami testów reguł.
+- Dodano walidację schematu, identyfikatorów, wersji rejestru, typów wejściowych i zakresu wyłącznie syntetycznych danych.
+- Dodano widok do uruchamiania pojedynczych przypadków lub całego zestawu i porównywania statusów evaluator’a.
+- Nie zmieniono obecnych reguł prawnych, ich statusów, kandydatów mapowania, danych RPL ani historii rekomendacji.
+- Nie dodano automatycznego zatwierdzania mapowań.

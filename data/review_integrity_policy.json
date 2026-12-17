@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "checkpoint_required": true,
+  "notice": "Lokalny punkt kontrolny wykrywa brak końcowego wpisu w dzienniku. Nie jest podpisem ani zabezpieczeniem przed celową zmianą obu plików."
+}

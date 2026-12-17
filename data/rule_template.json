@@ -1,0 +1,17 @@
+{
+  "rule_id": "RX-XXX-001",
+  "title": "Tytuł reguły",
+  "description": "Co reguła sprawdza i czego nie sprawdza.",
+  "category": "formal | quantity | prescription_type | technical",
+  "status": "draft",
+  "scope": "Zakres stosowania: rodzaj recepty, produkt lub sytuacja.",
+  "legal_basis": "Dokładny akt prawny, jednostka redakcyjna i wersja.",
+  "source_url": "https://...",
+  "valid_from": "YYYY-MM-DD",
+  "valid_to": null,
+  "reviewed_by": "Imię, nazwisko i kwalifikacja eksperta",
+  "reviewed_at": "YYYY-MM-DD",
+  "test_case_ids": ["TEST-001"],
+  "owner": "Osoba odpowiedzialna za utrzymanie reguły",
+  "notes": "Ograniczenia, wyjątki, interpretacje i historia zmian."
+}

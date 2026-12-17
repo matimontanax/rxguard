@@ -1,0 +1,53 @@
+# Python cache and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments
+.venv/
+venv/
+ENV/
+
+# Local credentials and Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local review history may contain manually entered reviewer codes and notes
+/data/mapping_review_events.jsonl
+/data/mapping_review_events.jsonl.head.json
+/data/mapping_review_events.jsonl.lock
+/data/mapping_review_events.jsonl.*.tmp
+
+# Private/local catalog snapshot and source files
+/data/rpl_human_products.json
+*.xlsx
+*.xls
+*.csv
+*.xml
+*.XLSX
+*.XLS
+*.CSV
+*.XML
+
+# Local exports and logs
+/exports/
+/export/
+/downloads/
+/data/exports/
+/logs/
+*.log
+
+# Build artifacts and operating-system files
+build/
+dist/
+*.zip
+.DS_Store
+Thumbs.db

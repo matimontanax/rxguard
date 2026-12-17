@@ -1,0 +1,54 @@
+{
+  "mapping_version": "0.2",
+  "notice": "Automatyczne dopasowanie aliasu tekstowego RPL tworzy wyłącznie kandydata klasyfikacji. Nie jest samodzielnym potwierdzeniem statusu prawnego produktu ani podstawą decyzji o realizacji recepty.",
+  "legal_source": {
+    "title": "Obwieszczenie Ministra Zdrowia z 21 września 2026 r. – tekst jednolity rozporządzenia w sprawie wykazu substancji psychotropowych, środków odurzających oraz nowych substancji psychoaktywnych",
+    "citation": "Dz.U. 2026 poz. 1419",
+    "published_at": "2026-10-28",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1419/text.pdf",
+    "official_eli_url": "https://eli.gov.pl/eli/DU/2026/1419/ogl"
+  },
+  "rpl_source": {
+    "title": "Rejestr Produktów Leczniczych – eksport przekazany do projektu",
+    "snapshot_date": "2026-11-27",
+    "source_file": "Rejestr_Produktow_Leczniczych_calosciowy_stan_na_dzien_20261127.xlsx"
+  },
+  "candidates": [
+    {
+      "candidate_id": "SUB-II-P-0001",
+      "listed_name": "LISDEKSAMFETAMINA",
+      "group": "II-P",
+      "list_annex": "Załącznik nr 1",
+      "list_part": "Część 2 – substancje psychotropowe grupy II-P",
+      "list_item": "82",
+      "chemical_description": "(2S)-2,6-diamino-N-[(2S)-1-fenylopropan-2-ylo]heksanamid",
+      "rpl_exact_aliases": [
+        "Lisdexamfetamini dimesylas"
+      ],
+      "legal_reference": "Dz.U. 2026 poz. 1419, załącznik nr 1, część 2 (grupa II-P), poz. 82; uwaga końcowa do grupy II-P obejmuje sole substancji wymienionych w tej grupie, jeżeli istnienie takich soli jest możliwe.",
+      "legal_reasoning_note": "Wykaz wymienia LISDEKSAMFETAMINĘ w grupie II-P. RPL zawiera zapis ‘Lisdexamfetamini dimesylas’. Uwaga końcowa do grupy II-P obejmuje możliwe sole. To uzasadnia utworzenie kandydata do mapowania, ale potwierdzenie tożsamości chemicznej i skutku prawnego konkretnego zapisu RPL wymaga zatwierdzenia przez eksperta.",
+      "evidence": [
+        {
+          "type": "rpl_common_name_exact_alias",
+          "value": "Lisdexamfetamini dimesylas",
+          "source": "Rejestr Produktów Leczniczych, migawka 2026-11-27"
+        },
+        {
+          "type": "legal_list_entry",
+          "value": "LISDEKSAMFETAMINA – grupa II-P, pozycja 82",
+          "source": "Dz.U. 2026 poz. 1419, załącznik nr 1, część 2"
+        },
+        {
+          "type": "group_salts_note",
+          "value": "Uwaga końcowa do grupy II-P obejmuje sole substancji wymienionych w grupie, jeżeli istnienie takich soli jest możliwe.",
+          "source": "Dz.U. 2026 poz. 1419, strona 19 PDF"
+        }
+      ],
+      "status": "candidate_requires_expert_review",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "approval_scope": "Mapowanie aliasu RPL do pozycji wykazu. Nie zatwierdza automatycznie innych produktów, preparatów złożonych ani reguł realizacji recept.",
+      "notes": "Dopasowanie wykonywane wyłącznie przez dokładny znormalizowany alias. Usuwany jest jedynie końcowy zapis mocy, np. ‘50 mg’. Nie usuwa się nazw soli, estrów, izomerów ani innych członów mogących zmieniać tożsamość substancji."
+    }
+  ]
+}

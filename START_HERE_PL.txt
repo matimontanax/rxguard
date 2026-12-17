@@ -1,0 +1,23 @@
+RxGuard v1.0 — Synthetic Prescription Test Library
+
+1. Rozpakuj cały folder RxGuard-v1.0.
+2. W Windows uruchom start_rxguard.bat.
+3. Nawigacja boczna zawiera bibliotekę przypadków oraz funkcje przeglądu,
+   kolejki, dowodów, audytu, eksportu, katalogu i laboratoriów.
+4. Biblioteka przypadków zawiera wyłącznie syntetyczne dane. Wynik sprawdza
+   zachowanie evaluator’a i nie potwierdza prawidłowości prawnej recepty.
+5. W testach formularza podawaj wyłącznie dane demonstracyjne, np. TEST-FARM-01.
+
+Katalog produktów: jeśli istnieje lokalny plik data/rpl_human_products.json,
+aplikacja użyje pełnej migawki RPL. Jeśli go nie ma, uruchomi się tryb DEMO
+z pięcioma fikcyjnymi produktami z data/demo_products.json. Pełnej migawki RPL
+nie dodawaj do publicznego repozytorium.
+
+WAŻNE: To prototyp edukacyjny. Nie uwierzytelnia recenzentów, nie zatwierdza
+mapowań i nie podejmuje decyzji o realizacji recept. Nie wpisuj danych pacjentów
+ani prawdziwych recept.
+
+Dziennik lokalny: data/mapping_review_events.jsonl
+Punkt kontrolny: data/mapping_review_events.jsonl.head.json
+
+Uruchomienie testów: python -m pytest -q

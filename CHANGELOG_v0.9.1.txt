@@ -1,0 +1,5 @@
+RxGuard v0.9.1
+
+- Poprawiono asercję jednego testu integralności: test sprawdza teraz rdzeń „kontroln”, więc akceptuje poprawną polską odmianę „punktem kontrolnym”.
+- Zaktualizowano widoczną wersję aplikacji i metadane wydania.
+- Nie zmieniono logiki walidacji, mapowań, źródeł ani danych RPL.
